@@ -1,3 +1,12 @@
+> **Fork note.** This fork ships a trimmed plugin, `mert-skills`, with 7 skills chosen to sit alongside Superpowers without overlap: `grill-me`, `grilling`, `grill-with-docs`, `domain-modeling`, `research`, `handoff`, `wait-what`. The other skill folders are kept unchanged so upstream updates merge cleanly. Install it in Claude Code:
+>
+> ```
+> claude plugin marketplace add MertKardas/skills
+> claude plugin install mert-skills@mert
+> ```
+>
+> Everything below is the upstream README.
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>

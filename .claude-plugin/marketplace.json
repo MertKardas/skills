@@ -1,22 +1,20 @@
 {
-  "name": "mattpocock",
+  "name": "mert",
   "owner": {
-    "name": "Matt Pocock",
-    "url": "https://www.aihero.dev"
+    "name": "MertKardas",
+    "url": "https://github.com/MertKardas"
   },
-  "description": "Matt Pocock's skills for real engineering, as an installable Claude Code plugin.",
+  "description": "A trimmed fork of Matt Pocock's skills, as an installable Claude Code plugin.",
   "plugins": [
     {
-      "name": "mattpocock-skills",
+      "name": "mert-skills",
       "source": "./",
-      "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
+      "description": "Grilling, domain modelling, research, handoff and wait-what from Matt Pocock's skills.",
       "category": "engineering",
       "keywords": [
-        "engineering",
         "skills",
-        "tdd",
-        "code-review",
-        "grilling"
+        "grilling",
+        "domain-modeling"
       ]
     }
   ]
