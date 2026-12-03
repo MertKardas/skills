@@ -20,8 +20,8 @@
     {
       "name": "behavior-bridge",
       "source": {
-        "source": "github",
-        "repo": "MertKardas/behavior-bridge"
+        "source": "url",
+        "url": "https://github.com/MertKardas/behavior-bridge.git"
       },
       "description": "Read and edit Unity Behavior graphs in a running Unity Editor through the Behavior Bridge package (unity command behavior ...).",
       "category": "development",
