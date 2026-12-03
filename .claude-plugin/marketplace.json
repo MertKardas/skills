@@ -16,6 +16,21 @@
         "grilling",
         "domain-modeling"
       ]
+    },
+    {
+      "name": "mert-behavior-bridge",
+      "source": {
+        "source": "github",
+        "repo": "MertKardas/behavior-bridge"
+      },
+      "description": "Read and edit Unity Behavior graphs in a running Unity Editor through the Behavior Bridge package (unity command behavior ...).",
+      "category": "development",
+      "keywords": [
+        "unity",
+        "unity-behavior",
+        "behavior-graph",
+        "game-ai"
+      ]
     }
   ]
 }
