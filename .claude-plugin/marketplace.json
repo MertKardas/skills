@@ -1,10 +1,10 @@
 {
-  "name": "mert",
+  "name": "sharkadius",
   "owner": {
     "name": "MertKardas",
     "url": "https://github.com/MertKardas"
   },
-  "description": "A trimmed fork of Matt Pocock's skills, as an installable Claude Code plugin.",
+  "description": "Sharkadius plugins for Claude Code: Mert Kardas's trimmed fork of Matt Pocock's skills, and Behavior Bridge for Unity Behavior graphs.",
   "plugins": [
     {
       "name": "mert-skills",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "name": "mert-behavior-bridge",
+      "name": "behavior-bridge",
       "source": {
         "source": "github",
         "repo": "MertKardas/behavior-bridge"

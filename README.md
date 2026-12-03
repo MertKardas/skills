@@ -2,7 +2,7 @@
 >
 > ```
 > claude plugin marketplace add MertKardas/skills
-> claude plugin install mert-skills@mert
+> claude plugin install mert-skills@sharkadius
 > ```
 >
 > Everything below is the upstream README.
