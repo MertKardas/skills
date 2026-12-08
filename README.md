@@ -1,4 +1,4 @@
-> **Fork note.** This is [MertKardas/skills](https://github.com/MertKardas/skills), a trimmed fork of [mattpocock/skills](https://github.com/mattpocock/skills). It ships one Claude Code plugin, `mert-skills`, with 7 skills chosen to sit alongside [Superpowers](https://github.com/obra/superpowers) without overlap. All the other skill folders are kept unchanged so upstream updates merge cleanly, but they are not part of the plugin.
+> **Fork note.** This is [MertKardas/skills](https://github.com/MertKardas/skills), a trimmed fork of [mattpocock/skills](https://github.com/mattpocock/skills). It ships one Claude Code plugin, `mert-skills`, with 7 upstream skills chosen to sit alongside [Superpowers](https://github.com/obra/superpowers) without overlap. All the other skill folders are kept unchanged so upstream updates merge cleanly, but they are not part of the plugin.
 >
 > | Skill | Invoked by | What it does |
 > | --- | --- | --- |
@@ -9,6 +9,7 @@
 > | [`research`](./skills/engineering/research/SKILL.md) | Model | Cited, primary-source research written to a Markdown file. |
 > | [`handoff`](./skills/productivity/handoff/SKILL.md) | You | Compacts the conversation so another agent can continue. |
 > | [`wait-what`](./skills/productivity/wait-what/SKILL.md) | You | Re-pitches a message that didn't land, in plain English. |
+> | [`mert-setup-workflow`](./skills/mert/mert-setup-workflow/SKILL.md) | You | Writes the work-flow rules into your user-level `CLAUDE.md`. |
 >
 > ### Install (Claude Code)
 >
@@ -18,6 +19,10 @@
 > ```
 >
 > To update: `claude plugin marketplace update sharkadius`.
+>
+> ### Work flow (every machine)
+>
+> Install [Superpowers](https://github.com/obra/superpowers) too, then run `/mert-skills:mert-setup-workflow` once. It makes `grilling` replace `superpowers:brainstorming` and sizes each task. Run it again after an update changes the rules.
 >
 > The same `sharkadius` marketplace also lists `behavior-bridge` (Unity Behavior graph editing through the [Behavior Bridge](https://github.com/MertKardas/behavior-bridge) package):
 >

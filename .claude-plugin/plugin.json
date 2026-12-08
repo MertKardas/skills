@@ -1,6 +1,6 @@
 {
   "name": "mert-skills",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "description": "A trimmed fork of Matt Pocock's skills: grilling, domain modelling, research, handoff and wait-what. Chosen to sit alongside Superpowers without overlap.",
   "author": {
     "name": "Matt Pocock",
@@ -25,6 +25,7 @@
     "./skills/productivity/grill-me",
     "./skills/productivity/grilling",
     "./skills/productivity/handoff",
-    "./skills/productivity/wait-what"
+    "./skills/productivity/wait-what",
+    "./skills/mert/mert-setup-workflow"
   ]
 }
