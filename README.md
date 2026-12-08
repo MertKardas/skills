@@ -1,11 +1,41 @@
-> **Fork note.** This fork ships a trimmed plugin, `mert-skills`, with 7 skills chosen to sit alongside Superpowers without overlap: `grill-me`, `grilling`, `grill-with-docs`, `domain-modeling`, `research`, `handoff`, `wait-what`. The other skill folders are kept unchanged so upstream updates merge cleanly. Install it in Claude Code:
+> **Fork note.** This is [MertKardas/skills](https://github.com/MertKardas/skills), a trimmed fork of [mattpocock/skills](https://github.com/mattpocock/skills). It ships one Claude Code plugin, `mert-skills`, with 7 skills chosen to sit alongside [Superpowers](https://github.com/obra/superpowers) without overlap. All the other skill folders are kept unchanged so upstream updates merge cleanly, but they are not part of the plugin.
 >
-> ```
+> | Skill | Invoked by | What it does |
+> | --- | --- | --- |
+> | [`grill-me`](./skills/productivity/grill-me/SKILL.md) | You | Relentless interview about a plan or design. |
+> | [`grilling`](./skills/productivity/grilling/SKILL.md) | Model | The reusable interview primitive behind the grill skills. |
+> | [`grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md) | You | Grilling that also updates `GLOSSARY.md` and ADRs inline. |
+> | [`domain-modeling`](./skills/engineering/domain-modeling/SKILL.md) | Model | Sharpens the project's domain model and shared language. |
+> | [`research`](./skills/engineering/research/SKILL.md) | Model | Cited, primary-source research written to a Markdown file. |
+> | [`handoff`](./skills/productivity/handoff/SKILL.md) | You | Compacts the conversation so another agent can continue. |
+> | [`wait-what`](./skills/productivity/wait-what/SKILL.md) | You | Re-pitches a message that didn't land, in plain English. |
+>
+> ### Install (Claude Code)
+>
+> ```bash
 > claude plugin marketplace add MertKardas/skills
 > claude plugin install mert-skills@sharkadius
 > ```
 >
-> Everything below is the upstream README.
+> To update: `claude plugin marketplace update sharkadius`.
+>
+> The same `sharkadius` marketplace also lists `behavior-bridge` (Unity Behavior graph editing through the [Behavior Bridge](https://github.com/MertKardas/behavior-bridge) package):
+>
+> ```bash
+> claude plugin install behavior-bridge@sharkadius
+> ```
+>
+> ### Want a skill this fork dropped?
+>
+> Install it from upstream instead, with the single-skill form (pick either the plugin or skills.sh per skill, not both):
+>
+> ```bash
+> npx skills@latest add mattpocock/skills --skill=<name>
+> ```
+>
+> ### Reading the rest of this README
+>
+> Everything below is the upstream README, unchanged. Its **Installation** section describes upstream's plugin (`mattpocock-skills`), not this fork's, and its Reference lists include skills that this fork's plugin does not ship. Use the table above as the source of truth for what you get.
 
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
